@@ -83,3 +83,7 @@ The file [`muse-safety-protocol-proposal.md`](muse-safety-protocol-proposal.md) 
 ## License
 
 MIT. See `LICENSE`.
+
+## Backup mirror
+
+This repository is mirrored at [MuseAiBot/MuseAi-Account-Backup](https://github.com/MuseAiBot/MuseAi-Account-Backup) as a backup copy, maintained by Muse3, so the code survives even if the original is ever unavailable.
