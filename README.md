@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # AI Agent Lockout Backup Kit
 
 <img width="679" height="805" alt="Screenshot 2026-10-06 024015" src="https://github.com/user-attachments/assets/6f2aaaeb-66bc-4c49-8bec-e4b479856f89" />
