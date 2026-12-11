@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Account-Backup, please cite it as below."
+type: software
+title: MuseAi-Account-Backup
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "AI Agent Lockout Backup Kit - a vendor-independent continuity kit for backing up, rotating, and recovering information used by AI agents, without storing secrets in the agent or in GitHub."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Account-Backup"
+url: "https://museaibot.github.io/MuseAi-Account-Backup/"
+license: MIT
+keywords:
+  - ai-agents
+  - backup
+  - data-recovery
+  - fedpromptly
+  - html
+  - muse-ai
+  - museai
+  - museaiagent
