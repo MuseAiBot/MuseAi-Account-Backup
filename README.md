@@ -2,7 +2,7 @@
 
 # MuseAi-Account-Backup
 
-![MuseAi-Account-Backup](assets/hero.svg)
+
 > AI Agent Lockout Backup Kit - a vendor-independent continuity kit for backing up, rotating, and recovering information used by AI agents, without storing secrets in the agent or in GitHub.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
